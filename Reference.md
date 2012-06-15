@@ -2,3 +2,5 @@
 2. [BufferList](BufferList-Class-Reference)
 3. [Stream](Stream-Class-Reference)
 4. [Bitstream](Bitstream-Class-Reference)
+5. [Base](Base-Class-Reference)
+6. [EventEmitter](EventEmitter-Class-Reference)
