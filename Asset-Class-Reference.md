@@ -1,0 +1,97 @@
+The `Asset` class is responsible for managing all aspects of the decoding pipeline from source to decoder.  You can use the `Asset` class to inspect information about an audio file, such as its format, metadata, and duration, as well as actually decode the file to raw linear PCM audio data.
+
+### Constructors
+  * [new Asset](#constructor)
+  * [fromURL](#fromURL)
+  * [fromFile](#fromFile)
+
+### Properties
+  * [buffered](#buffered)
+  * [duration](#duration)
+  * [format](#format)
+  * [metadata](#metadata)
+  * [active](#active)
+  * [source](#source)
+  * [demuxer](#demuxer)
+  * [decoder](#decoder)
+
+### Methods
+  * [start](#start)
+  * [stop](#stop)
+  * [get](#get)
+
+### Events
+  * [buffer](#buffer-event)
+  * [format](#format-event)
+  * [duration](#duration-event)
+  * [metadata](#metadata-event)
+  * [data](#data-event)
+  * [error](#error-event)
+
+## Constructors
+
+### <a name="constructor"/> new Asset(source)
+Creates an `Asset` with the specified [Source](Source-Class-Reference).
+
+### <a name="fromURL"/> Asset.fromURL(url)
+Creates an `Asset` with an `HTTPSource` pointing to the specified url.
+
+### <a name="fromFile"/> Asset.fromFile(file)
+Creates an `Asset` with a `FileSource` pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
+
+## Properties
+
+### <a name="buffered"/> Asset#buffered
+The percentage of the audio file that has been buffered by the `source`.
+
+### <a name="duration"/> Asset#duration
+The duration of the audio file in milliseconds
+
+### <a name="format"/> Asset#format
+The [format](Demuxer-Class-Reference#wiki-format) object describing the audio format as returned by the `demuxer`.
+
+### <a name="metadata"/> Asset#metadata
+An object containing any metadata embedded in the audio file.
+
+### <a name="active"/> Asset#active
+A boolean indicating whether the decoding pipeline is currently active.
+
+### <a name="source"/> Asset#source
+The backing [Source](Source-Class-Reference) object for the asset.
+
+### <a name="demuxer"/> Asset#demuxer
+The backing [Demuxer](Demuxer-Class-Reference) object for the asset, or null if demuxing hasn't started yet.
+
+### <a name="decoder"/> Asset#decoder
+The backing [Decoder](Decoder-Class-Reference) object for the asset, or null if decoding hasn't started yet.
+
+## Methods
+
+### <a name="start"/> Asset#start()
+Starts the decoding process of the asset.
+
+### <a name="stop"/> Asset#stop()
+Pauses the decoding process of the asset.
+
+### <a name="get"/> Asset#get(event, callback)
+Used for inspecting various parts of an audio file without actually decoding the entire file.  `event` is allowed to be either 'format', 'duration', or 'metadata'.  If the requested property has already been decoded at the time `get` is called, the callback is invoked immediately.  Otherwise, the asset waits until the requested event is emitted, at which point the callback is called and decoding is stopped.
+
+## Events
+
+### <a name="buffer-event"/> 'buffer', percent
+Emitted while the audio file is being loaded with a percentage between 0 and 100 representing the amount of the file that has been read so far.
+
+### <a name="format-event"/> 'format', object
+Emitted when the demuxer has decoded enough information to determine basic [format](Demuxer-Class-Reference#wiki-format) information about the audio file.
+
+### <a name="duration-event"/> 'duration', msecs
+Emitted when the duration of the audio file has been parsed.
+
+### <a name="metadata-event"/> 'metadata', object
+Emitted when any embedded metadata is decoded.
+
+### <a name="data-event"/> 'data', buffer
+Emitted when audio data is decoded.  `buffer` is a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays) containing decoded Linear PCM audio.
+
+### <a name="error-event"/> 'error', err
+Emitted when the an error is encountered in the decoding process.  Whenever an error is encountered, the decoding process is also stopped automatically.
