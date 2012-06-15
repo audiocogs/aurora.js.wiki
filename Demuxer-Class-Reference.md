@@ -25,7 +25,7 @@ When you implement your own demuxers, remember to call `Demuxer.register(YourDem
 
 ## Properties
 
-### Demuxer#stream
+### <a name="stream"/> Demuxer#stream
 The [Stream](Stream-Class-Reference) object that you can use for reading the file.
 
 ## Methods You Must Implement
