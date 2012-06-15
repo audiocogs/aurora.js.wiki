@@ -45,7 +45,7 @@ Creates an `Asset` with a `FileSource` pointing to the specified [File](https://
 The percentage of the audio file that has been buffered by the `source`.
 
 ### <a name="duration"/> Asset#duration
-The duration of the audio file in milliseconds
+The duration of the audio file in milliseconds.
 
 ### <a name="format"/> Asset#format
 The [format](Demuxer-Class-Reference#wiki-format) object describing the audio format as returned by the `demuxer`.
