@@ -37,7 +37,7 @@ A boolean that keeps track of whether the decoder has been sent the final buffer
 This method is optional and is called when a 'cookie' event is emitted by the [Demuxer](Demuxer-Class-Reference).  The cookie is passed as a [Buffer](Buffer-Class-Reference) object.
 
 ### <a name="readChunk"/> Decoder#readChunk()
-`readChunk` required, and is called by the framework whenever decoding is necessary.  `readChunk` is responsible for decoding the audio data found in the `stream` or `bitstream` and emitting [data](#data) events containing the decoded audio data as a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays).
+`readChunk` is required, and is called by the framework whenever decoding is necessary.  `readChunk` is responsible for decoding the audio data found in the `stream` or `bitstream` and emitting [data](#data) events containing the decoded audio data as a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays).
 
 If not enough data is available in the stream at the time `readChunk` is called, schedule it to be called event by registering `readChunk` for the 'available' event once in the future, e.g. `this.once('available', this.readChunk)'.
 
