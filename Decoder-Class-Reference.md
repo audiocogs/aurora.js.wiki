@@ -39,7 +39,7 @@ This method is optional and is called when a 'cookie' event is emitted by the [D
 ### <a name="readChunk"/> Decoder#readChunk()
 `readChunk` is required, and is called by the framework whenever decoding is necessary.  `readChunk` is responsible for decoding the audio data found in the `stream` or `bitstream` and emitting [data](#data) events containing the decoded audio data as a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays).
 
-If not enough data is available in the stream at the time `readChunk` is called, schedule it to be called later by registering `readChunk` for the 'available' event once in the future, e.g. `this.once('available', this.readChunk)'.
+If not enough data is available in the stream at the time `readChunk` is called, schedule it to be called later by registering `readChunk` for the 'available' event once in the future, e.g. `this.once('available', this.readChunk)`.
 
 If there is an error in the decoding process, emit an `error` event to stop the whole decoding process entirely.
 
