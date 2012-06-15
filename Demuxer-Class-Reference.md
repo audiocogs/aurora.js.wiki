@@ -15,6 +15,7 @@ When you implement your own demuxers, remember to call `Demuxer.register(YourDem
   * [metadata](#metadata)
   * [cookie](#cookie)
   * [data](#data)
+  * [error](#error)
 
 ### Optional Methods
   * [init](#init)
@@ -63,6 +64,9 @@ The `cookie` event should be emitted with a [Buffer](Buffer-Class-Reference) obj
 
 ### <a name="data"/> 'data', buffer, isLastBuffer
 The `data` event should be emitted whenever actual audio data is encountered.  It should be emitted with a buffer containing the audio data and a boolean saying whether this is the last buffer that will be emitted.
+
+### <a name="error"/> 'error', err
+Emitted when there is an error in the demuxer.
 
 ## Optional Methods
 
