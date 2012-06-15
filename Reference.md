@@ -5,11 +5,12 @@ The following are class references for Aurora.  They are organized by task.
 2. [Player](Player-Class-Reference)
 
 ### Low Level Decoding Process
-1. [Demuxer](Demuxer-Class-Reference)
-2. [Decoder](Decoder-Class-Reference)
-3. [Queue](Queue-Class-Reference)
-4. [AudioDevice](Device-Class-Reference)
-5. [Filter](Filter-Class-Reference)
+1. [Source](Source-Interface-Reference)
+2. [Demuxer](Demuxer-Class-Reference)
+3. [Decoder](Decoder-Class-Reference)
+4. [Queue](Queue-Class-Reference)
+5. [AudioDevice](Device-Class-Reference)
+6. [Filter](Filter-Class-Reference)
 
 ### Core stuff
 1. [Base](Base-Class-Reference)
