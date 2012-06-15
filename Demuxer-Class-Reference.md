@@ -1,6 +1,6 @@
 The `Demuxer` class is an abstract class that subclasses extend to implement probing, and reading of container formats (e.g. WAV, M4A, CAF, etc.).  `Demuxer`s receive data from the [Source](Source-Interface-Reference) and implement the `readChunk` method to read the format information, duration, metadata, and actual audio data to be passed to the [Decoder](Decoder-Class-Reference).
 
-When you implement your own `Demuxer`s, remember to call `Demuxer.register(YourDemuxer)` to register your demuxer with the framework.
+When you implement your own demuxers, remember to call `Demuxer.register(YourDemuxer)` to register your demuxer with the framework.
 
 ### Methods You Must Implement
   * [probe](#probe)
