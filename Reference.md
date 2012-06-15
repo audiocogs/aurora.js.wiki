@@ -8,9 +8,8 @@ The following are class references for Aurora.  They are organized by task.
 1. [Source](Source-Interface-Reference)
 2. [Demuxer](Demuxer-Class-Reference)
 3. [Decoder](Decoder-Class-Reference)
-4. [Queue](Queue-Class-Reference)
-5. [AudioDevice](AudioDevice-Class-Reference)
-6. [Filter](Filter-Class-Reference)
+4. [AudioDevice](AudioDevice-Class-Reference)
+5. [Filter](Filter-Class-Reference) - TODO
 
 ### Core stuff
 1. [Base](Base-Class-Reference)
