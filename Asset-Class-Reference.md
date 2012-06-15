@@ -25,6 +25,7 @@ The `Asset` class is responsible for managing all aspects of the decoding pipeli
   * [format](#format-event)
   * [duration](#duration-event)
   * [metadata](#metadata-event)
+  * [decodeStart](#decodeStart-event)
   * [data](#data-event)
   * [error](#error-event)
 
@@ -89,6 +90,9 @@ Emitted when the duration of the audio file has been parsed.
 
 ### <a name="metadata-event"/> 'metadata', object
 Emitted when any embedded metadata is decoded.
+
+### <a name="decodeStart-event"/> 'decodeStart'
+Emitted when decoding of the actual audio data begins.
 
 ### <a name="data-event"/> 'data', buffer
 Emitted when audio data is decoded.  `buffer` is a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays) containing decoded Linear PCM audio.
