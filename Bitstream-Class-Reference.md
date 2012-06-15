@@ -1,7 +1,7 @@
 The `Bitstream` class wraps a [Stream](Stream-Class-Reference) and adds methods to read data on an individual bit level.
 
 * [Constructor](#constructor)
-* [bitPosition (property)](#bitPosition)
+* [bitPosition](#bitPosition) _(property)_
 * [copy](#copy)
 * [offset](#offset)
 * [available](#available)
