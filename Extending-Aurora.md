@@ -18,6 +18,7 @@ MyDemuxer = Demuxer.extend(function() {
   }
 
 });
+```
 
 Writing the actual demuxing `readChunk` function is much more complicated.  Keep in mind that not all of the file will have been received yet at the time `readChunk` is called, so you may need to wait until the next `readChunk` call in order to read an entire data structure.  Checking whether enough data is available using the `stream.available` method will be helpful to you.
 
