@@ -1,20 +1,25 @@
-The `Bitstream` class wraps a [Stream](Stream-Class-Reference) and adds methods to read data on an individual bit level.
+The `Bitstream` class wraps a [Stream](Stream-Class-Reference) and adds methods to read data on an individual bit level.  It is commonly used by decoders in Aurora.
 
-* [Constructor](#constructor)
-* [bitPosition](#bitPosition) _(property)_
-* [copy](#copy)
-* [offset](#offset)
-* [available](#available)
-* [advance](#advance)
-* [align](#align)
-* [readOne](#readOne)
-* [peekOne](#peekOne)
-* [readSmall](#readSmall)
-* [peekSmall](#peekSmall)
-* [read](#read)
-* [peek](#peek)
-* [readBig](#readBig)
-* [peekBig](#peekBig)
+### Constructor
+  * [new Bitstream(stream)](#constructor)
+
+### Properties
+  * [bitPosition](#bitPosition) _(property)_
+
+### Methods
+  * [copy](#copy)
+  * [offset](#offset)
+  * [available](#available)
+  * [advance](#advance)
+  * [align](#align)
+  * [readOne](#readOne)
+  * [peekOne](#peekOne)
+  * [readSmall](#readSmall)
+  * [peekSmall](#peekSmall)
+  * [read](#read)
+  * [peek](#peek)
+  * [readBig](#readBig)
+  * [peekBig](#peekBig)
 
 ## Constructor
 
