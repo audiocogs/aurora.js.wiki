@@ -155,7 +155,7 @@ Returns a string containing the specified number of ascii characters, starting a
 ### Stream#readUTF8(length)
 Returns a string containing the specified number of UTF8 characters after the current `offset` and advances the current `offset`.
 
-### Stream#peekString(offset, length)
+### Stream#peekUTF8(offset, length)
 Returns a string containing the specified number of UTF8 characters, starting at the specified number of bytes past the current `offset`, without advancing the current `offset`.
 
 ### Stream#readBuffer(length)
