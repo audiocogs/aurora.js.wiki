@@ -1,6 +1,6 @@
 The `Decoder` class is an abstract class that subclasses extend to implement actual audio decoding for various codecs (e.g. MP3, AAC, FLAC, etc.).  `Decoder`s receive data from the [Demuxer](Demuxer-Class-Reference) and implement the `readChunk` method to decode the audio data into Linear PCM to be passed to the audio hardware for playback, or other output destination.
 
-When you implement your own decoders, remember to call Decoder.register(YourDecoder) to register your decoder with the framework.
+When you implement your own decoders, remember to call `Decoder.register(id, YourDecoder)` to register your decoder with the framework.
 
 ### Properties
   * [stream](#stream)
