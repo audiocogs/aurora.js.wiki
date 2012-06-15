@@ -2,6 +2,9 @@ The `Demuxer` class is an abstract class that subclasses extend to implement pro
 
 When you implement your own demuxers, remember to call `Demuxer.register(YourDemuxer)` to register your demuxer with the framework.
 
+### Properties
+  * [stream](#stream)
+
 ### Methods You Must Implement
   * [probe](#probe)
   * [readChunk](#readChunk)
@@ -19,6 +22,11 @@ When you implement your own demuxers, remember to call `Demuxer.register(YourDem
 ### Registering and Probing
   * [register](#register)
   * [find](#find)
+
+## Properties
+
+### Demuxer#stream
+The [Stream](Stream-Class-Reference) object that you can use for reading the file.
 
 ## Methods You Must Implement
 
