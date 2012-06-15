@@ -4,7 +4,7 @@ When you implement your own `Demuxer`s, remember to call `Demuxer.register(YourD
 
 ### Methods You Must Implement
   * [probe](#probe)
-  * [readChunk)(#readChunk)
+  * [readChunk](#readChunk)
 
 ### Events
   * [format](#format)
