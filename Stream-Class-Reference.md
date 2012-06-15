@@ -1,13 +1,19 @@
 The `Stream` class represents a stream of binary data backed by a BufferList.  `Stream`s handle the complexity of reading various types of values from a binary data stream for you, including issues regarding the native endianness of the platform.  `Stream`s are one of the most common pieces of code you will use when writing Aurora decoders.
 
+## Constructors
+
 ### new Stream(list)
 Creates a new `Stream` with the specified `BufferList`.
 
 ### Stream.fromBuffer(buffer)
 Returns a new `Stream` with a new `BufferList` containing the specified buffer.
 
+## Properties
+
 ### Stream#offset
 The current byte offset in the stream.
+
+## Methods
 
 ### Stream#copy()
 Returns a new `Stream` backed by the same data at the same offset.
