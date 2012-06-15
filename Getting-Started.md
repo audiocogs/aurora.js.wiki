@@ -54,7 +54,7 @@ var asset = Asset.fromURL('http://mysite.com/test.wav');
 asset.get('duration', function(duration) {
   // do something
 });
-``
+```
 
 If you want to decode the audio file for some other purpose than playing it, you can use the `Asset` class to do that.  Just use the `start` and `stop` methods to control when the decoding should start and stop and handle the `data` events emitted by the Asset.  You must call the `readChunk` method on the decoder yourself for each frame of audio data.
 
