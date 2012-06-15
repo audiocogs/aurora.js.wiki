@@ -1,7 +1,11 @@
 A `BufferList` is, as its name implies, a list of `Buffer` objects.  It manages the current total length of the list and is used by the `Stream` class internally.  When using Aurora, you won't deal with `BufferList`s directly very often.
 
+## Constructor
+
 ### new BufferList()
 Creates a new `BufferList` with no data.
+
+## Properties
 
 ### BufferList#availableBytes
 The current total length of the buffer list.
@@ -11,6 +15,8 @@ The number of buffers in the list.
 
 ### BufferList#first
 The first buffer in the list.
+
+## Methods
 
 ### BufferList#copy()
 Returns a copy of the buffer list with a shallow copy of the buffers. Modifying the buffers in the cloned `BufferList` will modify the buffers in the original `BufferList`.
