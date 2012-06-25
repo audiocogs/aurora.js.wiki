@@ -4,6 +4,6 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 
 1. [ALAC](/ofmlabs/alac.js)
 2. [FLAC](/ofmlabs/flac.js)
-3. [MP3](/ofmlabs/mp3.js)
+3. [MP3](/devongovett/mp3.js)
 4. [AAC](/ofmlabs/aac.js)
 5. [Ogg Vorbis](/jsantell/ogg.js)
