@@ -8,3 +8,4 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 4. [AAC](/ofmlabs/aac.js)
 5. [Ogg Vorbis](/jsantell/ogg.js)
 6. [Speex](/jpemartins/speex.js)
+7. [TTA](/JensNockert/trueaudio.js)
