@@ -3,4 +3,4 @@ Aurora.js is a framework that makes writing audio decoders in JavaScript easier.
 * [Getting Started](wiki/Getting-Started)
 * [Extending Aurora](wiki/Extending-Aurora)
 * [Class Reference](wiki/Reference)
-* [Known Users](wiki/Known-Users)
+* [Known Uses](wiki/Known-Uses)
