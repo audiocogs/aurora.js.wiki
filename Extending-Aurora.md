@@ -12,7 +12,7 @@ Let's write a simple `probe` method for the WAVE format:
 MyDemuxer = Demuxer.extend(function() {
   Demuxer.register(this);
 
-  this.readChunk = function(stream) {
+  this.probe = function(stream) {
     return stream.peekString(0, 4) === 'RIFF' && 
            stream.peekString(8, 4) === 'WAVE';
   }
