@@ -1,22 +1,22 @@
 The following are class references for Aurora.  They are organized by task.
 
 ### High Level API
-1. [Asset](Asset-Class-Reference)
-2. [Player](Player-Class-Reference)
+1. [AV.Asset](Asset-Class-Reference)
+2. [AV.Player](Player-Class-Reference)
 
 ### Low Level Decoding Process
-1. [Source](Source-Interface-Reference)
-2. [Demuxer](Demuxer-Class-Reference)
-3. [Decoder](Decoder-Class-Reference)
-4. [AudioDevice](AudioDevice-Class-Reference)
-5. [Filter](Filter-Class-Reference) - TODO
+1. [AV.Source](Source-Interface-Reference)
+2. [AV.Demuxer](Demuxer-Class-Reference)
+3. [AV.Decoder](Decoder-Class-Reference)
+4. [AV.AudioDevice](AudioDevice-Class-Reference)
+5. [AV.Filter](Filter-Class-Reference) - TODO
 
 ### Core stuff
-1. [Base](Base-Class-Reference)
-2. [EventEmitter](EventEmitter-Class-Reference)
+1. [AV.Base](Base-Class-Reference)
+2. [AV.EventEmitter](EventEmitter-Class-Reference)
 
 ### Dealing with binary data
-1. [Buffer](Buffer-Class-Reference)
-2. [BufferList](BufferList-Class-Reference)
-3. [Stream](Stream-Class-Reference)
-4. [Bitstream](Bitstream-Class-Reference)
+1. [AV.Buffer](Buffer-Class-Reference)
+2. [AV.BufferList](BufferList-Class-Reference)
+3. [AV.Stream](Stream-Class-Reference)
+4. [AV.Bitstream](Bitstream-Class-Reference)
