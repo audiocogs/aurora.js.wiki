@@ -1,7 +1,7 @@
-The `AudioDevice` class is responsible for interfacing with various audio APIs in browsers, keeping track of the current playback time based on the device hardware time, and the play/pause/seek state.  It emits the `refill` event with a buffer to fill with audio data when it needs new audio data.
+The `AV.AudioDevice` class is responsible for interfacing with various audio APIs in browsers, keeping track of the current playback time based on the device hardware time, and the play/pause/seek state.  It emits the `refill` event with a buffer to fill with audio data when it needs new audio data.
 
 ### Constructor
-  * [new AudioDevice](#constructor)
+  * [new AV.AudioDevice](#constructor)
 
 ### Properties
   * [playing](#playing)
@@ -18,26 +18,26 @@ The `AudioDevice` class is responsible for interfacing with various audio APIs i
 
 ## Constructor
 
-### <a name="constructor"/> new AudioDevice(sampleRate, channels)
-Creates a new `AudioDevice` with the specified sample rate and number of channels.
+### <a name="constructor"/> new AV.AudioDevice(sampleRate, channels)
+Creates a new `AV.AudioDevice` with the specified sample rate and number of channels.
 
 ## Properties
 
-### <a name="playing"/> AudioDevice#playing
+### <a name="playing"/> AV.AudioDevice#playing
 Whether or not the device is currently playing.  Changing this property will not have any effect.  Think of it as read-only. :)
 
-### <a name="currentTime"/> AudioDevice#currentTime
+### <a name="currentTime"/> AV.AudioDevice#currentTime
 The current playback time in milliseconds.
 
 ## Methods
 
-### <a name="start"/> AudioDevice#start()
+### <a name="start"/> AV.AudioDevice#start()
 Creates the correct audio device for the current browser if it hasn't already been created, and starts emitting [refill](#refill) and [timeUpdate](#timeUpdate) events and updating the `currentTime`.
 
-### <a name="stop"/> AudioDevice#stop()
+### <a name="stop"/> AV.AudioDevice#stop()
 Stops emitting all events and updating `currentTime`.
 
-### <a name="seek"/> AudioDevice#seek(time)
+### <a name="seek"/> AV.AudioDevice#seek(time)
 Seeks the `currentTime` to the given time.
 
 ## Events
@@ -90,8 +90,8 @@ Returns the current device time.
 
 # Registering and Creating Devices
 
-### <a name="register"/> AudioDevice.register(device)
+### <a name="register"/> AV.AudioDevice.register(device)
 Once you've implemented the `Device` interface, you must register it with the `AudioDevice` class using this method.
 
-### <a name="create"/> AudioDevice.create(sampleRate, channels)
+### <a name="create"/> AV.AudioDevice.create(sampleRate, channels)
 Finds the first supported audio device and returns an instance with the specified sample rate and number of channels.
