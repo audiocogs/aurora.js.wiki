@@ -1,7 +1,7 @@
-The `Player` class plays back audio data from various sources as decoded by the [Asset](Asset-Class-Reference) class.  In addition, it handles common audio filters like panning and volume adjustment, and interfacing with [AudioDevices](AudioDevice-Class-Reference) to keep track of the playback time.
+The `AV.Player` class plays back audio data from various sources as decoded by the [AV.Asset](Asset-Class-Reference) class.  In addition, it handles common audio filters like panning and volume adjustment, and interfacing with an [AV.AudioDevice](AudioDevice-Class-Reference) to keep track of the playback time.
 
 ### Constructors
-  * [new Player](#constructor)
+  * [new AV.Player](#constructor)
   * [fromURL](#fromURL)
   * [fromFile](#fromFile)
 
@@ -35,62 +35,62 @@ The `Player` class plays back audio data from various sources as decoded by the 
 
 ## Constructors
 
-### <a name="constructor"/> new Player(asset)
-Creates a `Player` with the specified [Asset](Asset-Class-Reference).
+### <a name="constructor"/> new AV.Player(asset)
+Creates a `AV.Player` with the specified [AV.Asset](Asset-Class-Reference).
 
-### <a name="fromURL"/> Player.fromURL(url)
-Creates a `Player` with an [Asset](Asset-Class-Reference) pointing to the specified url.
+### <a name="fromURL"/> AV.Player.fromURL(url)
+Creates a `AV.Player` with an [AV.Asset](Asset-Class-Reference) pointing to the specified url.
 
-### <a name="fromFile"/> Player.fromFile(file)
-Creates an `Player` with a [Asset](Asset-Class-Reference) pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
+### <a name="fromFile"/> AV.Player.fromFile(file)
+Creates an `AV.Player` with a [AV.Asset](Asset-Class-Reference) pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
 
 ## Properties
 
-### <a name="buffered"/> Player#buffered
+### <a name="buffered"/> AV.Player#buffered
 The percentage of the audio file that has been buffered by the `source`.
 
-### <a name="duration"/> Player#duration
+### <a name="duration"/> AV.Player#duration
 The duration of the audio file in milliseconds.
 
-### <a name="playing"/> Player#playing
+### <a name="playing"/> AV.Player#playing
 Whether the file is currently playing.
 
-### <a name="currentTime"/> Player#currentTime
+### <a name="currentTime"/> AV.Player#currentTime
 The current playback time in milliseconds.
 
-### <a name="volume"/> Player#volume
+### <a name="volume"/> AV.Player#volume
 The volume of the player as a percentage from 0 to 100.  Change this property to adjust the output volume.
 
-### <a name="pan"/> Player#pan
+### <a name="pan"/> AV.Player#pan
 The stereo pan of the player as a percentage from 0 to 100.
 
-### <a name="format"/> Player#format
+### <a name="format"/> AV.Player#format
 The [format](Demuxer-Class-Reference#wiki-format) object describing the audio format as returned by the `demuxer`.
 
-### <a name="metadata"/> Player#metadata
+### <a name="metadata"/> AV.Player#metadata
 An object containing any metadata embedded in the audio file.
 
-### <a name="asset"/> Player#asset
-The backing [Asset](Asset-Class-Reference) for the player.
+### <a name="asset"/> AV.Player#asset
+The backing [AV.Asset](Asset-Class-Reference) for the player.
 
-### <a name="filters"/> Player#filters
-An array of [Filter](Filter-Class-Reference)s that should be applied to the output audio.  Initially contains a `VolumeFilter` and a `PanFilter`.
+### <a name="filters"/> AV.Player#filters
+An array of [AV.Filter](Filter-Class-Reference)s that should be applied to the output audio.  Initially contains a `AV.VolumeFilter` and a `AV.PanFilter`.
 
 ## Methods
 
-### <a name="preload"/> Player#preload()
+### <a name="preload"/> AV.Player#preload()
 Starts loading the `asset` without playing it.
 
-### <a name="play"/> Player#play()
+### <a name="play"/> AV.Player#play()
 Starts playback for the `asset`.  If it hasn't been preloaded yet, [preload](#preload) will be called for you.
 
-### <a name="pause"/> Player#pause()
+### <a name="pause"/> AV.Player#pause()
 Pauses playback for the `asset` such that calling [play](#play) will start playback where it left off.
 
-### <a name="togglePlayback"/> Player#togglePlayback()
+### <a name="togglePlayback"/> AV.Player#togglePlayback()
 If the player is paused, start playback.  If the player is already playing, pause playback.
 
-### <a name="stop"/> Player#stop()
+### <a name="stop"/> AV.Player#stop()
 Stops playback of the `asset` in a destructive way.
 
 ## Events
