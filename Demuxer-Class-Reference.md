@@ -79,4 +79,4 @@ Called by the framework to initialize the demuxer.  You should not override the 
 All `Demuxer` subclasses should be registered with the `AV.Demuxer` class using this class method.
 
 ### <a name="find"/> AV.Demuxer.find(buffer)
-Finds a registered demuxer that supports the format as probed using the [probe](#probe) class method.  A [AV.Buffer](Buffer-Class-Reference) object should be passed to this method.
+Finds a registered demuxer that supports the format as probed using the [probe](#probe) class method.  An [AV.Buffer](Buffer-Class-Reference) object should be passed to this method.
