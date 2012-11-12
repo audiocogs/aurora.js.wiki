@@ -44,10 +44,10 @@ Advances the current bit offset by the specified number of bits. Advancing the b
 ### <a name="align"/> AV.Bitstream#align()
 Byte aligns the bitstream to the next available byte.
 
-### <a name="read"/> Bitstream#read(bits, signed)
+### <a name="read"/> AV.Bitstream#read(bits, signed)
 Reads the specified number of bits from the bitstream, up to 40 bits, and advances the current bit position.  If `signed` is set to `true`, the bits are interpreted as a signed integer, otherwise they are interpreted as unsigned.
 
-### <a name="peek"/> Bitstream#peek(bits, signed)
+### <a name="peek"/> AV.Bitstream#peek(bits, signed)
 Reads the specified number of bits from the bitstream, up to 40 bits, without advancing the bit position.  If `signed` is set to `true`, the bits are interpreted as a signed integer, otherwise they are interpreted as unsigned.
 
 ### <a name="readLSB"/> AV.Bitstream#readLSB(bits, signed)
