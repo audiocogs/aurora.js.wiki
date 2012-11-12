@@ -4,7 +4,7 @@ The `AV.Bitstream` class wraps an [AV.Stream](Stream-Class-Reference) and adds m
   * [new AV.Bitstream(stream)](#constructor)
 
 ### Properties
-  * [bitPosition](#bitPosition) _(property)_
+  * [bitPosition](#bitPosition)
 
 ### Methods
   * [copy](#copy)
