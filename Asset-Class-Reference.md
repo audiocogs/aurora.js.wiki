@@ -32,7 +32,7 @@ The `AV.Asset` class is responsible for managing all aspects of the decoding pip
 ## Constructors
 
 ### <a name="constructor"/> new AV.Asset(source)
-Creates an `AV.Asset` with the specified [AV.Source](Source-Class-Reference).
+Creates an `AV.Asset` with the specified [AV.Source](Source-Interface-Reference).
 
 ### <a name="fromURL"/> Asset.fromURL(url)
 Creates an `AV.Asset` with an `AV.HTTPSource` pointing to the specified url.
@@ -58,7 +58,7 @@ An object containing any metadata embedded in the audio file.
 A boolean indicating whether the decoding pipeline is currently active.
 
 ### <a name="source"/> AV.Asset#source
-The backing [AV.Source](Source-Class-Reference) object for the asset.
+The backing [AV.Source](Source-Interface-Reference) object for the asset.
 
 ### <a name="demuxer"/> AV.Asset#demuxer
 The backing [AV.Demuxer](Demuxer-Class-Reference) object for the asset, or null if demuxing hasn't started yet.
