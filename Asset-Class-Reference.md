@@ -1,7 +1,7 @@
-The `Asset` class is responsible for managing all aspects of the decoding pipeline from source to decoder.  You can use the `Asset` class to inspect information about an audio file, such as its format, metadata, and duration, as well as actually decode the file to raw linear PCM audio data.
+The `AV.Asset` class is responsible for managing all aspects of the decoding pipeline from source to decoder.  You can use the `AV.Asset` class to inspect information about an audio file, such as its format, metadata, and duration, as well as actually decode the file to raw linear PCM audio data.
 
 ### Constructors
-  * [new Asset](#constructor)
+  * [new AV.Asset](#constructor)
   * [fromURL](#fromURL)
   * [fromFile](#fromFile)
 
@@ -31,50 +31,50 @@ The `Asset` class is responsible for managing all aspects of the decoding pipeli
 
 ## Constructors
 
-### <a name="constructor"/> new Asset(source)
-Creates an `Asset` with the specified [Source](Source-Class-Reference).
+### <a name="constructor"/> new AV.Asset(source)
+Creates an `AV.Asset` with the specified [AV.Source](Source-Class-Reference).
 
 ### <a name="fromURL"/> Asset.fromURL(url)
-Creates an `Asset` with an `HTTPSource` pointing to the specified url.
+Creates an `AV.Asset` with an `AV.HTTPSource` pointing to the specified url.
 
 ### <a name="fromFile"/> Asset.fromFile(file)
-Creates an `Asset` with a `FileSource` pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
+Creates an `AV.Asset` with a `AV.FileSource` pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
 
 ## Properties
 
-### <a name="buffered"/> Asset#buffered
+### <a name="buffered"/> AV.Asset#buffered
 The percentage of the audio file that has been buffered by the `source`.
 
-### <a name="duration"/> Asset#duration
+### <a name="duration"/> AV.Asset#duration
 The duration of the audio file in milliseconds.
 
-### <a name="format"/> Asset#format
+### <a name="format"/> AV.Asset#format
 The [format](Demuxer-Class-Reference#wiki-format) object describing the audio format as returned by the `demuxer`.
 
-### <a name="metadata"/> Asset#metadata
+### <a name="metadata"/> AV.Asset#metadata
 An object containing any metadata embedded in the audio file.
 
-### <a name="active"/> Asset#active
+### <a name="active"/> AV.Asset#active
 A boolean indicating whether the decoding pipeline is currently active.
 
-### <a name="source"/> Asset#source
-The backing [Source](Source-Class-Reference) object for the asset.
+### <a name="source"/> AV.Asset#source
+The backing [AV.Source](Source-Class-Reference) object for the asset.
 
-### <a name="demuxer"/> Asset#demuxer
-The backing [Demuxer](Demuxer-Class-Reference) object for the asset, or null if demuxing hasn't started yet.
+### <a name="demuxer"/> AV.Asset#demuxer
+The backing [AV.Demuxer](Demuxer-Class-Reference) object for the asset, or null if demuxing hasn't started yet.
 
 ### <a name="decoder"/> Asset#decoder
-The backing [Decoder](Decoder-Class-Reference) object for the asset, or null if decoding hasn't started yet.
+The backing [AV.Decoder](Decoder-Class-Reference) object for the asset, or null if decoding hasn't started yet.
 
 ## Methods
 
-### <a name="start"/> Asset#start()
+### <a name="start"/> AV.Asset#start()
 Starts the decoding process of the asset.
 
-### <a name="stop"/> Asset#stop()
+### <a name="stop"/> AV.Asset#stop()
 Pauses the decoding process of the asset.
 
-### <a name="get"/> Asset#get(event, callback)
+### <a name="get"/> AV.Asset#get(event, callback)
 Used for inspecting various parts of an audio file without actually decoding the entire file.  `event` is allowed to be either 'format', 'duration', or 'metadata'.  If the requested property has already been decoded at the time `get` is called, the callback is invoked immediately.  Otherwise, the asset waits until the requested event is emitted, at which point the callback is called and decoding is stopped.
 
 ## Events
