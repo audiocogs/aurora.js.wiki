@@ -60,10 +60,10 @@ If you want to decode the audio file for some other purpose than playing it, you
 
 ```javascript
 asset.on('decodeStart', function() {
-  var list = new BufferList;
+  var list = new AV.BufferList;
   
   asset.on('data', function(buffer) {
-    list.push(new Buffer(buffer));
+    list.push(new AV.Buffer(buffer));
     asset.decoder.readChunk();
   });
 
