@@ -1,4 +1,4 @@
-The `AV.Decoder` class is a class abstraction that subclasses and extends audio decoding for various codecs (e.g. MP3, AAC, FLAC, etc.,).  Decoders receive data from the [AV.Demuxer](Demuxer-Class-Reference) and implement the `readChunk` method to decode the audio data into Linear PCM. This is passed to the audio hardware for playback (or any other output destination).
+The `AV.Decoder` class is an abstract class that subclasses extend to implement actual audio decoding for various codecs (e.g. MP3, AAC, FLAC, etc.).  Decoders receive data from the [AV.Demuxer](Demuxer-Class-Reference) and implement the `readChunk` method to decode the audio data into Linear PCM to be passed to the audio hardware for playback, or other output destination.
 
 When you implement your own decoders, remember to call `AV.Decoder.register(id, YourDecoder)` to register your decoder with the framework.
 
