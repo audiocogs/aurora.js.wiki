@@ -10,3 +10,7 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 6. [Speex](/jpemartins/speex.js)
 7. [TTA](/JensNockert/trueaudio.js)
 8. [MOD](/duckinator/mod.js)
+
+## Apps
+
+1. [Radio Flote](http://radioflote.com)
