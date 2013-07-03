@@ -18,7 +18,7 @@ importer browser.coffee aurora.js
 This will build all of Aurora into `aurora.js`, which you can include on your HTML page with a normal script tag.  If you want to work on Aurora itself, it is convenient to have `importer` run a development server for you:
 
 ```
-importer src/aurora.coffee -p 8080
+importer browser.coffee -p 8080
 ```
 
 This will run a development server on port `8080`, so including a script tag referring to `http://localhost:8080/` will load Aurora for you.  To change the port, change the `-p` option.
