@@ -12,7 +12,7 @@ Now you're ready to build Aurora.js.  To do that, use this command:
 
 ```
 cd path/to/Aurora.js
-importer src/aurora.coffee aurora.js
+importer browser.coffee aurora.js
 ```
 
 This will build all of Aurora into `aurora.js`, which you can include on your HTML page with a normal script tag.  If you want to work on Aurora itself, it is convenient to have `importer` run a development server for you:
