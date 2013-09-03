@@ -19,6 +19,7 @@ The `AV.Asset` class is responsible for managing all aspects of the decoding pip
   * [start](#start)
   * [stop](#stop)
   * [get](#get)
+  * [decodeToBuffer](#decodeToBuffer)
 
 ### Events
   * [buffer](#buffer-event)
@@ -76,6 +77,9 @@ Pauses the decoding process of the asset.
 
 ### <a name="get"/> AV.Asset#get(event, callback)
 Used for inspecting various parts of an audio file without actually decoding the entire file.  `event` is allowed to be either 'format', 'duration', or 'metadata'.  If the requested property has already been decoded at the time `get` is called, the callback is invoked immediately.  Otherwise, the asset waits until the requested event is emitted, at which point the callback is called and decoding is stopped.
+
+### <a name="decodeToBuffer"/> AV.Asset#decodeToBuffer(callback)
+Decodes the entire file and calls `callback` with a single `Float32Array` containing the decoded samples.  It is preferrable to use the streaming decoding APIs (e.g. data events), so use this as a last resort when using such a streaming API is impossible.
 
 ## Events
 
