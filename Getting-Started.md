@@ -27,7 +27,7 @@ This will run a development server on port `8080`, so including a script tag ref
 
 Aurora supports loading audio files from two sources out of the box: HTTP and local Files.  The [AV.Player](Player-Class-Reference) class is used to play back audio.
 
-Out of the box, Aurora supports LPCM, uLaw and aLaw encoded files in a number of common containers such as WAV, AU, AIFF, CAF and M4A.  To add support for more codecs, all you need to do is build them and include them on your HTML page.  You can find several codecs that we've written on our [Github](https://github.com/ofmlabs/) page including [FLAC.js](https://github.com/ofmlabs/flac.js), [ALAC.js](https://github.com/ofmlabs/alac.js), [MP3.js](https://github.com/devongovett/mp3.js), and [AAC.js](https://github.com/ofmlabs/aac.js).
+Out of the box, Aurora supports LPCM, uLaw and aLaw encoded files in a number of common containers such as WAV, AU, AIFF, CAF and M4A.  To add support for more codecs, all you need to do is build them and include them on your HTML page.  You can find several codecs that we've written on our [Github](https://github.com/audiocogs/) page including [FLAC.js](https://github.com/audiocogs/flac.js), [ALAC.js](https://github.com/audiocogs/alac.js), [MP3.js](https://github.com/devongovett/mp3.js), and [AAC.js](https://github.com/audiocogs/aac.js).
 
 To load an audio file over HTTP, use the `AV.Player.fromURL` method.  Note that the audio can only be loaded from the same domain as your page, unless you've setup the proper [CORS headers](https://developer.mozilla.org/En/HTTP_access_control).
 
@@ -56,19 +56,24 @@ asset.get('duration', function(duration) {
 });
 ```
 
-If you want to decode the audio file for some other purpose than playing it, you can use the `AV.Asset` class to do that.  Just use the `start` and `stop` methods to control when the decoding should start and stop and handle the `data` events emitted by the Asset.  You must call the `readChunk` method on the decoder yourself for each frame of audio data.
+If you want to decode the audio file for some other purpose than playing it, you can use the `AV.Asset` class to do that.  Just use the `start` and `stop` methods to control when the decoding should start and stop and handle the `data` events emitted by the Asset.
 
 ```javascript
-asset.on('decodeStart', function() {
-  var list = new AV.BufferList;
+var asset = AV.Asset.fromURL('http://mysite.com/test.wav');
+var list = new AV.BufferList;
   
-  asset.on('data', function(buffer) {
-    list.push(new AV.Buffer(buffer));
-    asset.decoder.readChunk();
-  });
-
-  asset.decoder.readChunk();
+asset.on('data', function(buffer) {
+  list.push(new AV.Buffer(buffer));
 });
 
 asset.start();
+```
+
+Alternatively, if you want to decode an entire file to a single buffer to do some processing on, you can use the asset's `decodeToBuffer` method.
+
+```javascript
+var asset = AV.Asset.fromURL('http://mysite.com/test.wav');
+asset.decodeToBuffer(function(buffer) {
+  // buffer is now a Float32Array containing the entire decoded audio file
+});
 ```
