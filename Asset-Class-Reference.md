@@ -4,6 +4,7 @@ The `AV.Asset` class is responsible for managing all aspects of the decoding pip
   * [new AV.Asset](#constructor)
   * [fromURL](#fromURL)
   * [fromFile](#fromFile)
+  * [fromBuffer](#fromBuffer)
 
 ### Properties
   * [buffered](#buffered)
@@ -40,6 +41,9 @@ Creates an `AV.Asset` with an `AV.HTTPSource` pointing to the specified url.
 
 ### <a name="fromFile"/> Asset.fromFile(file)
 Creates an `AV.Asset` with a `AV.FileSource` pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
+
+### <a name="fromBuffer"/> Asset.fromBuffer(buffer)
+Creates an `AV.Asset` with an `AV.BufferSource` created from the specified buffer. `buffer` can be an [AV.Buffer](Buffer-Class-Reference), an `ArrayBuffer`, a typed array, a Node `Buffer`, or even an [AV.BufferList](BufferList-Class-Reference) for decoding sequences of buffers.
 
 ## Properties
 
