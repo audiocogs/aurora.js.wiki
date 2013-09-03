@@ -7,13 +7,17 @@ When you implement your own decoders, remember to call `AV.Decoder.register(id, 
   * [bitstream](#bitstream)
   * [receivedFinalBuffer](#receivedFinalBuffer)
 
+### Methods
+  * [decode](#decode)
+  * [seek](#seek)
+
 ### Methods To Implement
   * [setCookie](#setCookie)
   * [readChunk](#readChunk)
 
 ### Events
   * [data](#data)
-  * [available](#available)
+  * [end](#end)
   * [error](#error)
 
 ### Registering and Finding
@@ -31,28 +35,38 @@ A [AV.Bitstream](Bitstream-Class-Reference) object containing the audio data.
 ### <a name="receivedFinalBuffer"/> AV.Decoder#receivedFinalBuffer
 A boolean that keeps track of whether the decoder has been sent the final buffer from the [AV.Demuxer](Demuxer-Class-Reference) yet.
 
+## Methods
+
+### <a name="decode"/> AV.Decoder#decode()
+This is the method called by higher levels of the framework (or you directly) to decode a packet.  It wraps around the decoder's [readChunk](#readChunk) method to handle errors, underflows, emitting data and end events, and keeping track of the decoder's state.
+
+### <a name="seek"/> AV.Decoder#seek(timestamp)
+The default implementation asks the demuxer to seek to the timestamp, and updates its underlying [stream](#stream).  Decoders can override for custom seeking behavior.  Returns the timestamp of the actual seek point it jumped to.
+
 ## Methods To Implement
 
 ### <a name="setCookie"/> AV.Decoder#setCookie(cookie)
 This method is optional and is called when a 'cookie' event is emitted by the [AV.Demuxer](Demuxer-Class-Reference).  The cookie is passed as an [AV.Buffer](Buffer-Class-Reference) object.
 
 ### <a name="readChunk"/> AV.Decoder#readChunk()
-`readChunk` is required, and is called by the framework whenever decoding is necessary.  `readChunk` is responsible for decoding the audio data found in the `stream` or `bitstream` and emitting [data](#data) events containing the decoded audio data as a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays).
+`readChunk` is required, and is called by the framework whenever decoding is necessary.  `readChunk` is responsible for decoding the audio data found in the `stream` or `bitstream` and returning decoded audio packets as [Typed Arrays](https://developer.mozilla.org/en/JavaScript_typed_arrays).
 
-If not enough data is available in the stream at the time `readChunk` is called, schedule it to be called later by registering `readChunk` for the 'available' event once in the future, e.g. `this.once('available', this.readChunk)`.
+If an error occurs during decoding, throw an error object (i.e. `new Error(message)`).
 
-If there is an error in the decoding process, emit an `error` event to stop the whole decoding process entirely.
+If not enough data is available, throw an `AV.UnderflowError` (this is automatically thrown by the builtin [Stream](Stream-Class-Reference) and [Bitstream](Bitstream-Class-Reference) classes, so you normally don't need to worry about underflows.
+
+This method should not be called directly by your code, use the [decode](#decode) method.
 
 ## Events
 
 ### <a name="data"/> 'data', buffer
-You should emit the `data` event whenever you have decoded some number of samples of Linear PCM audio data.  You should include the data as a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays).
+Decoded audio data is emitted as a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays)
 
-### <a name="available"/> 'available'
-This event is emitted by the `AV.Decoder` class whenever new data is available from the [AV.Demuxer](Demuxer-Class-Reference).
+### <a name="end"/> 'end'
+Emitted when the decoder has reached the end of its input.
 
 ### <a name="error"/> 'error', err
-You should emit the `error` event whenever there is an error in the decoder. Emitting this event will halt the rest of the decoding process.
+The `error` event is emitted whenever there is an error in the decoder.  If an error occurs, the entire decoding process halts.
 
 ## Registering and Finding
 
