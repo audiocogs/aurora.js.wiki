@@ -99,7 +99,7 @@ Emitted when any embedded metadata is decoded.
 Emitted when decoding of the actual audio data begins.
 
 ### <a name="data-event"/> 'data', buffer
-Emitted when audio data is decoded.  `buffer` is a [Typed Array](https://developer.mozilla.org/en/JavaScript_typed_arrays) containing decoded Linear PCM audio.
+Emitted when audio data is decoded.  `buffer` is a [Float32Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays/Float32Array) containing decoded Linear PCM audio.  The data emitted by this event is always a `Float32Array`; if you need the original data as returned by the decoder, use the decoder's `data` event.
 
 ### <a name="error-event"/> 'error', err
 Emitted when the an error is encountered in the decoding process.  Whenever an error is encountered, the decoding process is also stopped automatically.
