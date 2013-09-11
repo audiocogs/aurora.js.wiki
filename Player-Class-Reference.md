@@ -115,7 +115,7 @@ Emitted when any embedded metadata is decoded.
 Emitted when the audio file is ready to play.
 
 ### <a name="progress-event"/> 'progress, percent
-Emitted while the audio file is playing with updates to the current playback time as a percentage from 0 to 100.
+Emitted while the audio file is playing with updates to the current playback time in milliseconds.
 
 ### <a name="error-event"/> 'error', err
 Emitted when the an error is encountered in the decoding process.  Whenever an error is encountered, the decoding process is also stopped automatically.
