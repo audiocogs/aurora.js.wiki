@@ -2,17 +2,22 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 
 ## Codecs
 
-1. [ALAC](/audiocogs/alac.js)
-2. [FLAC](/audiocogs/flac.js)
-3. [MP3](/audiocogs/mp3.js)
-4. [AAC](/audiocogs/aac.js)
-5. [Ogg Vorbis](/devongovett/oggvorbis.js) (via Emscripten)
-6. [Opus](/devongovett/oggvorbis.js) (via Emscripten)
-6. [Speex](/jpemartins/speex.js)
-7. [TTA](/JensNockert/trueaudio.js)
-8. [MOD](/duckinator/mod.js)
-9. [Ogg Vorbis](/jsantell/ogg.js) (not working)
+* [ALAC](/audiocogs/alac.js)
+* [FLAC](/audiocogs/flac.js)
+* [MP3](/audiocogs/mp3.js)
+* [AAC](/audiocogs/aac.js)
+* [Ogg Vorbis](/devongovett/oggvorbis.js) (via Emscripten)
+* [Opus](/devongovett/oggvorbis.js) (via Emscripten)
+* [Speex](/jpemartins/speex.js)
+* [TTA](/JensNockert/trueaudio.js)
+* [MOD](/duckinator/mod.js)
+* [Ogg Vorbis](/jsantell/ogg.js) (not working)
+
 
 ## Apps
 
-1. [Radio Flote](http://radioflote.com)
+* [Radio Flote](http://radioflote.com)
+
+## Other
+
+* [WebSocket streaming](/fsbdev/aurora-websocket)
