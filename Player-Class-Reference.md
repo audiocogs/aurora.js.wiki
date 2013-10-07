@@ -119,3 +119,6 @@ Emitted while the audio file is playing with updates to the current playback tim
 
 ### <a name="error-event"/> 'error', err
 Emitted when the an error is encountered in the decoding process.  Whenever an error is encountered, the decoding process is also stopped automatically.
+
+### <a name="end-event"/> 'end'
+Emitted when the audio file ends.
