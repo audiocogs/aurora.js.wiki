@@ -33,6 +33,7 @@ The `AV.Player` class plays back audio data from various sources as decoded by t
   * [ready](#ready-event)
   * [progress](#progress-event)
   * [error](#error-event)
+  * [end](#end-event)
 
 ## Constructors
 
