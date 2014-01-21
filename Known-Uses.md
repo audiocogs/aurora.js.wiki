@@ -18,6 +18,8 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 
 * [Radio Flote](http://radioflote.com)
 * [WebTunes](https://bitbucket.org/vladkorotnev/webtunes) [Intro video](http://www.youtube.com/watch?v=8XF-FwMMBEM)
+* [audiobox.fm](http://audiobox.fm)
+* [Baboom](http://baboom.com/kimdotcom/) (forked version)
 
 ## Other
 
