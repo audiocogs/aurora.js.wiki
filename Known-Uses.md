@@ -13,6 +13,10 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 * [MOD](/duckinator/mod.js)
 * [Ogg Vorbis](/jsantell/ogg.js) (not working)
 
+## Sources
+
+* [WebSocket streaming](/fsbdev/aurora-websocket)
+* [Amazon S3 source](https://github.com/mattberkowitz/awssource)
 
 ## Apps
 
@@ -20,7 +24,3 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 * [WebTunes](https://bitbucket.org/vladkorotnev/webtunes) [Intro video](http://www.youtube.com/watch?v=8XF-FwMMBEM)
 * [audiobox.fm](http://audiobox.fm)
 * [Baboom](http://baboom.com/kimdotcom/) (forked version)
-
-## Other
-
-* [WebSocket streaming](/fsbdev/aurora-websocket)
