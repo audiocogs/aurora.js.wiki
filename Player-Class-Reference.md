@@ -47,7 +47,15 @@ Creates a `AV.Player` with an [AV.Asset](Asset-Class-Reference) pointing to the 
 Creates an `AV.Player` with a [AV.Asset](Asset-Class-Reference) pointing to the specified [File](https://developer.mozilla.org/en/DOM/File).
 
 ### <a name="fromBuffer"/> AV.Player.fromBuffer(buffer)
-Creates an `AV.Player` with an `AV.BufferSource` pointing to the specified buffer. `buffer` can be an [AV.Buffer](Buffer-Class-Reference), an `ArrayBuffer`, a typed array, a Node `Buffer`, or even an [AV.BufferList](BufferList-Class-Reference) for decoding sequences of buffers.
+Creates an `AV.Player` with an `AV.BufferSource` pointing to the specified buffer.
+
+`buffer` can be one of the following:
+
+- an [AV.Buffer](Buffer-Class-Reference),
+- an `ArrayBuffer`,
+- a typed array,
+- a Node `Buffer`, or
+- even an [AV.BufferList](BufferList-Class-Reference) for decoding sequences of buffers.
 
 ## Properties
 
