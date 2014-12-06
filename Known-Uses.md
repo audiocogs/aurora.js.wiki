@@ -12,6 +12,7 @@ This page lists all of the known applications or extensions of Aurora.js, decode
 * [Speex](/jpemartins/speex.js)
 * [TTA](/JensNockert/trueaudio.js)
 * [MOD](/duckinator/mod.js)
+* [SPC](https://github.com/MatthewCallis/spc.js) (Super Nintendo)
 * [Ogg Vorbis](/jsantell/ogg.js) (not working)
 
 ## Sources
