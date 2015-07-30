@@ -123,7 +123,7 @@ Emitted when any embedded metadata is decoded.
 ### <a name="ready-event"/> 'ready'
 Emitted when the audio file is ready to play.
 
-### <a name="progress-event"/> 'progress, percent
+### <a name="progress-event"/> 'progress', msecs
 Emitted while the audio file is playing with updates to the current playback time in milliseconds.
 
 ### <a name="error-event"/> 'error', err
