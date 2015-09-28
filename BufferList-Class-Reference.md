@@ -30,7 +30,7 @@ The current total length of the buffer list.
 ### <a name="availableBuffers"/> AV.BufferList#availableBuffers
 The current number of buffers in the list.
 
-### <a name="availableBuffers"/> AV.BufferList#availableBuffers
+### <a name="numBuffers"/> AV.BufferList#numBuffers
 The total number of buffers in the list.
 
 ### <a name="first"/> AV.BufferList#first
