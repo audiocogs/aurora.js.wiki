@@ -36,7 +36,7 @@ The total number of buffers in the list.
 ### <a name="first"/> AV.BufferList#first
 The current first buffer in the list, or the head.
 
-### <a name="first"/> AV.BufferList#first
+### <a name="last"/> AV.BufferList#last
 The last buffer in the list, or the tail.
 
 ## Methods
