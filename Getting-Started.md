@@ -1,5 +1,29 @@
 This guide will teach you how to use the high level API of Aurora.js to extract information about audio files and play them back.
 
+## Installation
+
+The best way to use Aurora.js, is via [Browserify](http://github.com/substack/node-browserify). You can install via [npm](http://npmjs.com).
+
+    npm install av
+
+You'll also need to install the codecs you want to use. For example, for [flac.js](http://github.com/audiocogs/flac.js):
+
+    npm install flac.js
+
+Then, require the module and codecs you need:
+
+```javascript
+// app.js
+var AV = require('av');
+require('flac.js');
+
+// ... use aurora here
+```
+
+And build this file using browserify:
+
+    browserify app.js -o out.js
+
 ## Playing an audio file
 
 Aurora supports loading audio files from two sources out of the box: HTTP and local Files.  The [AV.Player](Player-Class-Reference) class is used to play back audio.
