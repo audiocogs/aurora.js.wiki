@@ -1,28 +1,5 @@
 This guide will teach you how to use the high level API of Aurora.js to extract information about audio files and play them back.
 
-## Installation
-
-The first thing you must do is to download and build Aurora.js.  To do this, download the source code from Github, and build using the [importer](https://github.com/devongovett/importer) module.  Assuming you already have [Node.js](http://nodejs.org/) and [npm](http://npmjs.org/) installed, you can install `importer` with the following command:
-
-```
-sudo npm install importer -g
-```
-
-Now you're ready to build Aurora.js.  To do that, use this command:
-
-```
-cd path/to/Aurora.js
-importer browser.coffee aurora.js
-```
-
-This will build all of Aurora into `aurora.js`, which you can include on your HTML page with a normal script tag.  If you want to work on Aurora itself, it is convenient to have `importer` run a development server for you:
-
-```
-importer browser.coffee -p 8080
-```
-
-This will run a development server on port `8080`, so including a script tag referring to `http://localhost:8080/` will load Aurora for you.  To change the port, change the `-p` option.
-
 ## Playing an audio file
 
 Aurora supports loading audio files from two sources out of the box: HTTP and local Files.  The [AV.Player](Player-Class-Reference) class is used to play back audio.
